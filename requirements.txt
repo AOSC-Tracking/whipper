@@ -5,3 +5,4 @@ PyGObject
 ruamel.yaml
 setuptools_scm
 discid
+packaging
